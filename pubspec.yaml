@@ -1,0 +1,22 @@
+name: dkl_rider_app
+description: Dr Kalebi Labs rider payment app prototype for mobile and web.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  csv: ^6.0.0
+  file_picker: ^8.1.2
+  geolocator: ^13.0.1
+  image_picker: ^1.1.2
+  intl: ^0.19.0
+  path_provider: ^2.1.4
+  share_plus: ^10.0.2
+  uuid: ^4.5.0
+
+flutter:
+  uses-material-design: true
